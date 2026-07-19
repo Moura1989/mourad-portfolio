@@ -693,6 +693,7 @@
             <div class="header-btns">
                 <a href="#portfolio" class="btn">View My Work</a>
                 <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                <a href="resume.pdf" class="btn btn-secondary" download>Download CV</a>
             </div>
         </div>
     </header>
@@ -766,7 +767,7 @@
                 <!-- Facebook Videos (9:16) -->
                 <div class="portfolio-item" data-category="facebook" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Facebook+Video+1" alt="Facebook Video 1">
+                        <img src="images/facebook-740974928194081.jpg" alt="Facebook Video 1">
                         <div class="portfolio-overlay">
                             <i class="fab fa-facebook-f play-icon"></i>
                             <h3>News Update</h3>
@@ -777,7 +778,7 @@
                 </div>
                 <div class="portfolio-item" data-category="facebook" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Facebook+Video+2" alt="Facebook Video 2">
+                        <img src="images/facebook-1869022863561310.jpg" alt="Facebook Video 2">
                         <div class="portfolio-overlay">
                             <i class="fab fa-facebook-f play-icon"></i>
                             <h3>Community Story</h3>
@@ -788,7 +789,7 @@
                 </div>
                 <div class="portfolio-item" data-category="facebook" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Facebook+Video+3" alt="Facebook Video 3">
+                        <img src="images/facebook-607226045574543.jpg" alt="Facebook Video 3">
                         <div class="portfolio-overlay">
                             <i class="fab fa-facebook-f play-icon"></i>
                             <h3>Regional Report</h3>
@@ -799,7 +800,7 @@
                 </div>
                 <div class="portfolio-item" data-category="facebook" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Facebook+Video+4" alt="Facebook Video 4">
+                        <img src="images/facebook-1721315035386670.jpg" alt="Facebook Video 4">
                         <div class="portfolio-overlay">
                             <i class="fab fa-facebook-f play-icon"></i>
                             <h3>Special Feature</h3>
@@ -810,7 +811,7 @@
                 </div>
                 <div class="portfolio-item" data-category="facebook" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Facebook+Video+5" alt="Facebook Video 5">
+                        <img src="images/facebook-859467989132065.jpg" alt="Facebook Video 5">
                         <div class="portfolio-overlay">
                             <i class="fab fa-facebook-f play-icon"></i>
                             <h3>Daily Digest</h3>
@@ -823,7 +824,7 @@
                 <!-- TikTok Videos (9:16) -->
                 <div class="portfolio-item" data-category="tiktok" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=TikTok+Video+1" alt="TikTok Video 1">
+                        <img src="https://placehold.co/112x200?text=TikTok+Video+1" alt="TikTok Video 1">
                         <div class="portfolio-overlay">
                             <i class="fab fa-tiktok play-icon"></i>
                             <h3>Traditional Olive Press</h3>
@@ -834,7 +835,7 @@
                 </div>
                 <div class="portfolio-item" data-category="tiktok" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=TikTok+Video+2" alt="TikTok Video 2">
+                        <img src="https://placehold.co/112x200?text=TikTok+Video+2" alt="TikTok Video 2">
                         <div class="portfolio-overlay">
                             <i class="fab fa-tiktok play-icon"></i>
                             <h3>Respect for Teachers</h3>
@@ -845,7 +846,7 @@
                 </div>
                 <div class="portfolio-item" data-category="tiktok" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=TikTok+Video+3" alt="TikTok Video 3">
+                        <img src="https://placehold.co/112x200?text=TikTok+Video+3" alt="TikTok Video 3">
                         <div class="portfolio-overlay">
                             <i class="fab fa-tiktok play-icon"></i>
                             <h3>Traffic Officer Hero</h3>
@@ -856,7 +857,7 @@
                 </div>
                 <div class="portfolio-item" data-category="tiktok" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=TikTok+Video+4" alt="TikTok Video 4">
+                        <img src="https://placehold.co/112x200?text=TikTok+Video+4" alt="TikTok Video 4">
                         <div class="portfolio-overlay">
                             <i class="fab fa-tiktok play-icon"></i>
                             <h3>Rescue at Sea</h3>
@@ -867,7 +868,7 @@
                 </div>
                 <div class="portfolio-item" data-category="tiktok" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=TikTok+Video+5" alt="TikTok Video 5">
+                        <img src="https://placehold.co/112x200?text=TikTok+Video+5" alt="TikTok Video 5">
                         <div class="portfolio-overlay">
                             <i class="fab fa-tiktok play-icon"></i>
                             <h3>Etna Eruption</h3>
@@ -880,7 +881,7 @@
                 <!-- Instagram Videos (9:16) -->
                 <div class="portfolio-item" data-category="instagram" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Instagram+Video+1" alt="Instagram Video 1">
+                        <img src="https://placehold.co/112x200?text=Instagram+Video+1" alt="Instagram Video 1">
                         <div class="portfolio-overlay">
                             <i class="fab fa-instagram play-icon"></i>
                             <h3>Reel Story 1</h3>
@@ -891,7 +892,7 @@
                 </div>
                 <div class="portfolio-item" data-category="instagram" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Instagram+Video+2" alt="Instagram Video 2">
+                        <img src="https://placehold.co/112x200?text=Instagram+Video+2" alt="Instagram Video 2">
                         <div class="portfolio-overlay">
                             <i class="fab fa-instagram play-icon"></i>
                             <h3>Reel Story 2</h3>
@@ -902,7 +903,7 @@
                 </div>
                 <div class="portfolio-item" data-category="instagram" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Instagram+Video+3" alt="Instagram Video 3">
+                        <img src="https://placehold.co/112x200?text=Instagram+Video+3" alt="Instagram Video 3">
                         <div class="portfolio-overlay">
                             <i class="fab fa-instagram play-icon"></i>
                             <h3>Reel Story 3</h3>
@@ -913,7 +914,7 @@
                 </div>
                 <div class="portfolio-item" data-category="instagram" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Instagram+Video+4" alt="Instagram Video 4">
+                        <img src="https://placehold.co/112x200?text=Instagram+Video+4" alt="Instagram Video 4">
                         <div class="portfolio-overlay">
                             <i class="fab fa-instagram play-icon"></i>
                             <h3>Reel Story 4</h3>
@@ -924,7 +925,7 @@
                 </div>
                 <div class="portfolio-item" data-category="instagram" data-aspect="9-16">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/112x200?text=Instagram+Video+5" alt="Instagram Video 5">
+                        <img src="https://placehold.co/112x200?text=Instagram+Video+5" alt="Instagram Video 5">
                         <div class="portfolio-overlay">
                             <i class="fab fa-instagram play-icon"></i>
                             <h3>Reel Story 5</h3>
@@ -937,7 +938,7 @@
                 <!-- YouTube Videos (16:9) -->
                 <div class="portfolio-item" data-category="youtube" data-aspect="16-9">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/356x200?text=YouTube+Video+1" alt="YouTube Video 1">
+                        <img src="https://img.youtube.com/vi/_Cbf-w8psAU/hqdefault.jpg" alt="YouTube Video 1">
                         <div class="portfolio-overlay">
                             <i class="fab fa-youtube play-icon"></i>
                             <h3>Documentary Feature</h3>
@@ -948,7 +949,7 @@
                 </div>
                 <div class="portfolio-item" data-category="youtube" data-aspect="16-9">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/356x200?text=YouTube+Video+2" alt="YouTube Video 2">
+                        <img src="https://placehold.co/356x200?text=YouTube+Video+2" alt="YouTube Video 2">
                         <div class="portfolio-overlay">
                             <i class="fab fa-youtube play-icon"></i>
                             <h3>News Recap</h3>
@@ -959,7 +960,7 @@
                 </div>
                 <div class="portfolio-item" data-category="youtube" data-aspect="16-9">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/356x200?text=YouTube+Video+3" alt="YouTube Video 3">
+                        <img src="https://placehold.co/356x200?text=YouTube+Video+3" alt="YouTube Video 3">
                         <div class="portfolio-overlay">
                             <i class="fab fa-youtube play-icon"></i>
                             <h3>Interview</h3>
@@ -970,7 +971,7 @@
                 </div>
                 <div class="portfolio-item" data-category="youtube" data-aspect="16-9">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/356x200?text=YouTube+Video+4" alt="YouTube Video 4">
+                        <img src="https://placehold.co/356x200?text=YouTube+Video+4" alt="YouTube Video 4">
                         <div class="portfolio-overlay">
                             <i class="fab fa-youtube play-icon"></i>
                             <h3>Event Coverage</h3>
@@ -981,7 +982,7 @@
                 </div>
                 <div class="portfolio-item" data-category="youtube" data-aspect="16-9">
                     <div class="portfolio-img">
-                        <img src="https://via.placeholder.com/356x200?text=YouTube+Video+5" alt="YouTube Video 5">
+                        <img src="https://placehold.co/356x200?text=YouTube+Video+5" alt="YouTube Video 5">
                         <div class="portfolio-overlay">
                             <i class="fab fa-youtube play-icon"></i>
                             <h3>Explainer Video</h3>
@@ -1004,21 +1005,53 @@
                     <div class="slide active">
                         <img src="image1.jpg" alt="Infography Project 1">
                         <div class="slide-caption">
-                            <h3>Social Media Analytics Dashboard</h3>
-                            <p>Designed a comprehensive dashboard tracking engagement across platforms</p>
+                            <h3>Highest-Paid Moroccan Players in Ligue 1</h3>
+                            <p>Data infographic ranking Moroccan footballers by monthly salary</p>
                         </div>
                     </div>
                     <div class="slide">
                         <img src="image2.jpg" alt="Infography Project 2">
                         <div class="slide-caption">
-                            <h3>Content Strategy Flowchart</h3>
-                            <p>Streamlined content creation process for a global brand</p>
+                            <h3>Libya's 2020 Personality of the Year Poll</h3>
+                            <p>Results infographic for Afrigatenews' annual reader poll</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="image3.jpg" alt="Infography Project 3">
+                        <div class="slide-caption">
+                            <h3>Maghreb Countries' Wind Energy Capacity</h3>
+                            <p>Regional data visualization comparing wind power output</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="image4.jpg" alt="Infography Project 4">
+                        <div class="slide-caption">
+                            <h3>Arms Import Sources: Algeria vs. Morocco</h3>
+                            <p>Comparative infographic based on SIPRI defense data</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="image5.jpg" alt="Infography Project 5">
+                        <div class="slide-caption">
+                            <h3>Richest African Countries by GDP per Capita</h3>
+                            <p>2024 ranking infographic with country-by-country breakdown</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="image6.jpg" alt="Infography Project 6">
+                        <div class="slide-caption">
+                            <h3>Top 10 African Airports of 2024</h3>
+                            <p>Ranking infographic sourced from Skytrax data</p>
                         </div>
                     </div>
                 </div>
                 <div class="slider-arrow next"><i class="fas fa-chevron-right"></i></div>
                 <div class="slider-nav">
                     <span class="active"></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
                     <span></span>
                 </div>
             </div>
@@ -1095,7 +1128,7 @@
                         <div class="contact-icon"><i class="fas fa-phone"></i></div>
                         <div class="contact-text">
                             <h3>Phone</h3>
-                            <a href="tel:+44 07497341981">+44 07497341981</a>
+                            <a href="tel:+447497341981">+44 7497 341981</a>
                         </div>
                     </div>
                     <div class="contact-item">
